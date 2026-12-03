@@ -4,7 +4,7 @@ import { join } from 'node:path';
 
 const MAX_BYTES = 1_048_576;
 const MAX_DIMENSION = 1024;
-const EXPECTED_SHA256 = '5939443ff81522142eeab0125eb21ff8829a4e14a628315c3aed52e3b9806c09';
+const EXPECTED_SHA256 = 'ef8153ccff2592b113b10338c94eea80678f0a85ce6cd2aa869137bfbaef7380';
 
 /**
  * Parse width and height from a JPEG buffer's SOF marker after verifying SOI/EOI.
